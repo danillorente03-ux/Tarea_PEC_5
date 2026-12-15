@@ -41,6 +41,9 @@
     height: 30%;
     animation: recorrer var(--duracion) linear infinite alternate;
 }
+.tarjeta-proyecto:first-child .trabajo-movimiento{
+    width: 40%;
+}
 .trabajo-movimiento img{
     flex: 0 0 100%;
     width: 100%;

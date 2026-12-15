@@ -456,23 +456,23 @@
         padding: 24px 20px;
     }
     .pasos-que-sigo{
+        text-align: center;
         padding: 15px 0 30px;
     }
     .pasos-que-sigo h3{
         margin: 5px 0;
-        font-size: 1.25rem;
+        font-size: 2rem;
     }
     .pasos-que-sigo h2{
-        font-size: 1.5rem;
+        font-size: 1.8rem;
     }
     .pasos-que-sigo p{
-        margin-top: 18px;
+        margin-top: 10px;
         font-size: 1rem;
         line-height: 1.25;
     }
     .pasos-que-sigo::after{
-        bottom: 10px;
-        height: 2px;
+        display: none;
     }
     .experiencia-formacion{
         padding: 30px 20px;
@@ -499,11 +499,13 @@
     }
     .aportar h2{
         font-size: 1.4rem;
+        text-align: center;
         grid-row: auto;
         margin: 0 0 24px;
     }
     .aportar h2::after{
-        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
         height: 2px;
         margin-bottom: 10px;
     }
@@ -514,14 +516,17 @@
     }
     .aportar .especialidades:nth-child(3){
         border-top: 1px solid #888888;
+        border-bottom: 1px solid #888888;
     }
     .especialidades h3{
         font-size: 1.125rem;
         line-height: 1.5;
+        text-align: center;
     }
     .especialidades p{
         font-size: 0.875rem;
         line-height: 1.5;
+        text-align: center;
     }
     .preguntas-frecuentes{
         padding: 24px 20px;
